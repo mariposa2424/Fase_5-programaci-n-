@@ -22,7 +22,7 @@ def clasificar_compromiso(duracion, clics):
     if duracion > 180 and clics > 8: 
         return "alto"
     
-    elif duracion > 60 or clics >3: 
+    elif duracion < 60 or clics < 3: 
         return "bajo"
     
     else: 
