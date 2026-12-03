@@ -22,7 +22,7 @@ def clasificar_compromiso(duracion, clics):
     if duracion > 180 and clics > 8: 
         return "alto"
     
-    elif duracion > 60 and clics >3: 
+    elif duracion > 60 or clics >3: 
         return "bajo"
     
     else: 
@@ -42,7 +42,7 @@ for sesion in sesiones:
 
 # ipresion de los resultados del informe
     print(f"Cliente: {id_clientes}")
-    print(f"duracion de la sesion: {duracion} minutos")
+    print(f"duracion de la sesion: {duracion} segundos")
     print(f"numero de clics: {clics}")
     print(f"nivel de compromiso: {nivel_compromiso}")
     print("-" * 50)
